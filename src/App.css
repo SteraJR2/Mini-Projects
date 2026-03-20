@@ -1,0 +1,85 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.weatherDiv {
+  width: min(400px);
+  height: min(550px);
+  background: linear-gradient(135deg, #00b894 0%, #6c5ce7 50%, #00cec9 100%);
+  border-radius: 30px;
+  color: #f0f0f0;
+  text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.613);
+}
+.weatherAppInput {
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.7);
+  outline: none;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.weatherAppInput::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+.submitBtn {
+  width: 90px;
+  height: auto;
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.19);
+  background: rgba(228, 227, 227, 0.476);
+  margin-left: 10px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  transition: 0.2s;
+}
+.submitBtn:hover {
+  transform: scale(1.1);
+}
+.submitBtn:active {
+  transform: scale(1.05);
+}
+p {
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-top: 5px;
+  margin-bottom: 0;
+}
